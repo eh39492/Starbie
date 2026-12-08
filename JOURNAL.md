@@ -218,7 +218,6 @@ First, I spent some time making sure the parts were in good condition and figuri
 ![1695](https://halflife.hackclub-assets.com/sessions/865zpjCy5G9OC9atYCS9lcJ2wHUyjAn3/13362e52ee740c7be60e36418144e88ba41d35e024fc21fcdc44e3852b16d032.jpg)
 ![1696](https://halflife.hackclub-assets.com/sessions/865zpjCy5G9OC9atYCS9lcJ2wHUyjAn3/77a917857befba3bc3590a2f750fe01eec43f485b480050f8a0936902a1821fc.jpg)
 
-
 it went pretty well, so i decided to go for it and keep soldering.
 within the hour i had gotten the buttons the dispaly
 
