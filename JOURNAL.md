@@ -23,7 +23,7 @@
 7. [2026-11-19: Work session](#2026-11-19-work-session)
 8. [2026-12-03: Dec 3  - some parts here and learned some soldering](#2026-12-03-dec-3---some-parts-here-and-learned-some-solderin)
 9. [2026-12-06: Dec 5 -beginning soldering](#2026-12-06-dec-5--beginning-soldering)
-10. [2026-12-08: dec 7 - fixing issues and solving problems](#2026-12-08-dec-7---fixing-issues-and-solving-problems)
+10. [2026-12-07: dec 7 - fixing issues and solving problems](#2026-12-07-dec-7---fixing-issues-and-solving-problems)
 
 ## Design
 
@@ -230,7 +230,7 @@ Then I got started on soldering the pin headers for the MPU and XIAO.
 
 ill solder the mpu and xiao on tomorrow.
 
-### 2026-12-08: dec 7 - fixing issues and solving problems
+### 2026-12-07: dec 7 - fixing issues and solving problems
 
 **2h**
 
